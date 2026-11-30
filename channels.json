@@ -435,6 +435,13 @@
     "id": "C0AU3ELADMK"
   },
   {
+    "channel":"hackclub-maharashtra",
+    "match":"maharashtra",
+    "type":"indian-state",
+    "url":"https://app.slack.com/client/E09V59WQY1E/C0CNYA9627J",
+    "id":"C0CNYA9627J"
+  },
+  {
     "channel":"vietnamese",
     "match":"vietnam",
     "type":"country",
